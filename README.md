@@ -31,6 +31,9 @@ queued week's date arrives.
 
    - `--tag new`, `--tag reissue` or `--tag "new pressing"` adds a tag.
    - `--note "..."` writes the note at the same time.
+   - `--discogs` adds the album's Discogs page as its Buy link (found through
+     MusicBrainz). `--buy https://...` uses any link you choose instead, such
+     as the artist's own store.
    - If more than one album matches, it lists them with their IDs and writes
      nothing. Run it again with `--mbid <id>` for the right one.
    - If nothing matches, check the spelling, or find the release group on
@@ -89,6 +92,7 @@ removed from `picks.json`, so the full history stays there too.
 | `artist`, `title`, `year` | As on MusicBrainz. `add_pick.py` fills these in. |
 | `note` | Required. Up to 280 characters. |
 | `tag` | Optional: `new`, `reissue` or `new pressing`. |
+| `buy` | Optional: an `https://` link to buy it, shown as a Buy button. |
 
 `schema.json` is the formal version of this table.
 

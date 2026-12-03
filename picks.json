@@ -43,6 +43,55 @@
           "tag": "new"
         }
       ]
+    },
+    {
+      "goLive": "2026-12-04",
+      "title": "Picks",
+      "picks": [
+        {
+          "mbid": "3b023116-0306-4065-834d-254d6ec48fe0",
+          "artist": "Lucy Dacus",
+          "title": "No Burden",
+          "year": 2016,
+          "note": "Tenth anniversary of her debut album.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/1047250"
+        },
+        {
+          "mbid": "747c8c05-d5a0-42b7-bb5f-5a6521b16259",
+          "artist": "Bill Withers",
+          "title": "Naked & Warm",
+          "year": 1976,
+          "note": "Re-release on translucent blue vinyl.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/163096"
+        },
+        {
+          "mbid": "0df23c7f-bc3f-39dd-805a-c4de489bd569",
+          "artist": "The Black Keys",
+          "title": "Magic Potion",
+          "year": 2006,
+          "note": "The stripped-down best of The Black Keys. 20th anniversary reissue on blue vinyl.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/79401"
+        },
+        {
+          "mbid": "6c9ae3dd-32ad-472c-96be-69d0a3536261",
+          "artist": "David Bowie",
+          "title": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
+          "year": 1972,
+          "note": "An escapist concept album, showcasing the artistic range of Bowie.",
+          "buy": "https://www.discogs.com/master/1561"
+        },
+        {
+          "mbid": "8e8a594f-2175-38c7-a871-abb68ec363e7",
+          "artist": "Miles Davis",
+          "title": "Kind of Blue",
+          "year": 1959,
+          "note": "Not a re-release, but an excellent addition to any collection.",
+          "buy": "https://www.discogs.com/master/5460"
+        }
+      ]
     }
   ]
 }

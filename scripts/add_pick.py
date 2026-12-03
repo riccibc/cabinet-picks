@@ -5,6 +5,8 @@
   python3 scripts/add_pick.py --week 2026-11-20 --artist "..." --title "..." --tag reissue
   python3 scripts/add_pick.py --week 2026-11-20 --artist "..." --title "..." --note "In my words."
   python3 scripts/add_pick.py --week 2026-11-20 --mbid <release-group id>
+  python3 scripts/add_pick.py --week 2026-11-20 --artist "..." --title "..." --discogs
+  python3 scripts/add_pick.py --week 2026-11-20 --artist "..." --title "..." --buy https://...
 
 Artist, title and year are written as MusicBrainz has them. The week is
 created if it doesn't exist. The note is left empty unless --note is given,
@@ -34,6 +36,9 @@ def main():
     p.add_argument("--mbid", help="release-group ID, to choose between matches")
     p.add_argument("--tag", choices=TAGS)
     p.add_argument("--note", default="")
+    p.add_argument("--buy", help="link to buy it (https), e.g. the artist's store")
+    p.add_argument("--discogs", action="store_true",
+                   help="use the album's Discogs page as the buy link (looked up through MusicBrainz)")
     p.add_argument("--week-title", default="Picks", help="heading for a new week (default: Picks)")
     args = p.parse_args()
 
@@ -75,6 +80,16 @@ def main():
     }
     if args.tag:
         pick["tag"] = args.tag
+    if args.buy:
+        if not args.buy.startswith("https://"):
+            sys.exit("--buy must be an https:// link")
+        pick["buy"] = args.buy
+    elif args.discogs:
+        url = mb.discogs_url(group["id"])
+        if url:
+            pick["buy"] = url
+        else:
+            print("MusicBrainz has no Discogs link for this album; added without one.")
     if not pick["year"]:
         sys.exit(f"MusicBrainz has no release date for {pick['artist']} — {pick['title']}; add it by hand with the year.")
 

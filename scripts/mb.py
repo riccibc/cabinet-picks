@@ -49,6 +49,16 @@ def release_group(mbid):
     return json.loads(body)
 
 
+def discogs_url(mbid):
+    """The Discogs page MusicBrainz links to for this release group, or None."""
+    _, body = _get(f"{BASE}/release-group/{mbid}?inc=url-rels&fmt=json")
+    for rel in json.loads(body).get("relations", []):
+        url = (rel.get("url") or {}).get("resource", "")
+        if "discogs.com/master/" in url:
+            return url.replace("http://", "https://", 1)
+    return None
+
+
 def has_cover(mbid):
     """True if the Cover Art Archive has a front cover for the release group."""
     try:

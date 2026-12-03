@@ -40,17 +40,18 @@ def main():
             tag = f" · {p['tag']}" if p.get("tag") else ""
             link = f"https://musicbrainz.org/release-group/{p['mbid']}"
             lines.append(f"- **{p['artist']} — [{p['title']}]({link})** ({p['year']}{tag})  ")
-            lines.append(f"  {p['note']}")
+            lines.append(f"  {p['note']}" + (f" [Buy]({p['buy']})" if p.get("buy") else ""))
         lines.append("")
     (ROOT / "ARCHIVE.md").write_text("\n".join(lines).rstrip() + "\n")
 
     with open(ROOT / "picks.csv", "w", newline="") as f:
         out = csv.writer(f)
-        out.writerow(["goLive", "artist", "title", "year", "tag", "note", "musicbrainz"])
+        out.writerow(["goLive", "artist", "title", "year", "tag", "note", "buy", "musicbrainz"])
         for w in weeks:
             for p in w["picks"]:
                 out.writerow([w["goLive"], p["artist"], p["title"], p["year"], p.get("tag", ""),
-                              p["note"], f"https://musicbrainz.org/release-group/{p['mbid']}"])
+                              p["note"], p.get("buy", ""),
+                              f"https://musicbrainz.org/release-group/{p['mbid']}"])
 
     total = sum(len(w["picks"]) for w in weeks)
     print(f"ARCHIVE.md and picks.csv: {len(weeks)} week(s), {total} pick(s).")
