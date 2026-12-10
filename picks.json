@@ -92,6 +92,56 @@
           "buy": "https://www.discogs.com/master/5460"
         }
       ]
+    },
+    {
+      "goLive": "2026-12-11",
+      "title": "Picks",
+      "picks": [
+        {
+          "mbid": "b794625a-9dfd-3d43-9aab-17b72366543e",
+          "artist": "Michael Hurley, The Unholy Modal Rounders, Jeffrey Frederick & The Clamtones",
+          "title": "Have Moicy!",
+          "year": 1976,
+          "note": "50th anniversary edition of a 1976 freak-folk classic, newly pressed with fresh liner notes.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/329576"
+        },
+        {
+          "mbid": "566373d2-1ab3-431b-9448-510b6c7f9001",
+          "artist": "Adrianne Lenker",
+          "title": "abysskiss",
+          "year": 2018,
+          "note": "Her quiet 2018 solo album, back on vinyl from 4AD.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/1434070"
+        },
+        {
+          "mbid": "9ae4e54c-ec74-3f15-823a-8302fc9a832d",
+          "artist": "Billy Bragg & Wilco",
+          "title": "Mermaid Avenue",
+          "year": 1998,
+          "note": "Woody Guthrie's unrecorded lyrics set to music. Reissued this week alongside a box set of unheard tracks.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/9603"
+        },
+        {
+          "mbid": "1bdf0c54-c3f8-4908-8f77-4caac2291833",
+          "artist": "Veronica Falls",
+          "title": "Veronica Falls",
+          "year": 2011,
+          "note": "15th anniversary edition of their debut, with covers and B-sides added.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/371232"
+        },
+        {
+          "mbid": "740ec10a-e887-38a6-a04d-fe2069c9e2a7",
+          "artist": "Nick Drake",
+          "title": "Pink Moon",
+          "year": 1972,
+          "note": "Not a re-release, just one to have in any collection.",
+          "buy": "https://www.discogs.com/master/13933"
+        }
+      ]
     }
   ]
 }
