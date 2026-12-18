@@ -4,7 +4,7 @@ Built from picks.json by scripts/build_archive.py. Don't edit by hand.
 
 ## 2026
 
-19 records.
+20 records.
 
 ### Picks · Dec 18, 2026
 
@@ -16,6 +16,8 @@ Built from picks.json by scripts/build_archive.py. Don't edit by hand.
   A new all-analog cut from the 1970 master on 180-gram vinyl, in a gatefold sleeve. "Santa Claus Is Coming to Town" has never sounded this close. [Buy](https://www.discogs.com/master/121875)
 - **The Beach Boys — [The Beach Boys’ Christmas Album](https://musicbrainz.org/release-group/dae9e689-d16a-36c3-95b6-5e02891dd16f)** (1964 · new pressing)  
   The 1964 classic, pressed on liquid-filled vinyl with gold glitter swirling inside. The fun one of the week. [Buy](https://www.discogs.com/master/78422)
+- **Laura Nyro — [Christmas and the Beads of Sweat](https://musicbrainz.org/release-group/a06e2586-d5ad-31c3-96eb-9ccd85f414a1)** (1970 · reissue)  
+  Her 1970 album is back on vinyl, and it's good for a slow December night. [Buy](https://www.discogs.com/master/99404)
 
 ### Picks · Dec 11, 2026
 
