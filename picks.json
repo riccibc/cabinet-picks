@@ -142,6 +142,47 @@
           "buy": "https://www.discogs.com/master/13933"
         }
       ]
+    },
+    {
+      "goLive": "2026-12-18",
+      "title": "Picks",
+      "picks": [
+        {
+          "mbid": "a6cb95e2-c44a-44e8-b662-b5bb0ffb4a6f",
+          "artist": "Sufjan Stevens",
+          "title": "Worst Christmas Ever!",
+          "year": 2026,
+          "note": "Fifteen favorites from his two Christmas box sets, on one record for the first time, plus his first new holiday song in about fifteen years.",
+          "tag": "new",
+          "buy": "https://www.discogs.com/master/4399262"
+        },
+        {
+          "mbid": "0d2e08b3-4856-40b8-bb39-e2a51d6c3a52",
+          "artist": "Sharon Jones & the Dap‐Kings",
+          "title": "It’s a Holiday Soul Party",
+          "year": 2015,
+          "note": "Deep soul and funk for the holidays, opening with \"8 Days (Of Hanukkah).\" Turn it up and let the party start.",
+          "buy": "https://www.discogs.com/master/905561"
+        },
+        {
+          "mbid": "003d3be4-8f93-3914-85c2-d334870f58f9",
+          "artist": "Jackson 5",
+          "title": "Christmas Album",
+          "year": 1970,
+          "note": "A new all-analog cut from the 1970 master on 180-gram vinyl, in a gatefold sleeve. \"Santa Claus Is Coming to Town\" has never sounded this close.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/121875"
+        },
+        {
+          "mbid": "dae9e689-d16a-36c3-95b6-5e02891dd16f",
+          "artist": "The Beach Boys",
+          "title": "The Beach Boys’ Christmas Album",
+          "year": 1964,
+          "note": "The 1964 classic, pressed on liquid-filled vinyl with gold glitter swirling inside. The fun one of the week.",
+          "tag": "new pressing",
+          "buy": "https://www.discogs.com/master/78422"
+        }
+      ]
     }
   ]
 }

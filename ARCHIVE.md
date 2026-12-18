@@ -4,7 +4,31 @@ Built from picks.json by scripts/build_archive.py. Don't edit by hand.
 
 ## 2026
 
-10 records.
+19 records.
+
+### Picks · Dec 18, 2026
+
+- **Sufjan Stevens — [Worst Christmas Ever!](https://musicbrainz.org/release-group/a6cb95e2-c44a-44e8-b662-b5bb0ffb4a6f)** (2026 · new)  
+  Fifteen favorites from his two Christmas box sets, on one record for the first time, plus his first new holiday song in about fifteen years. [Buy](https://www.discogs.com/master/4399262)
+- **Sharon Jones & the Dap‐Kings — [It’s a Holiday Soul Party](https://musicbrainz.org/release-group/0d2e08b3-4856-40b8-bb39-e2a51d6c3a52)** (2015)  
+  Deep soul and funk for the holidays, opening with "8 Days (Of Hanukkah)." Turn it up and let the party start. [Buy](https://www.discogs.com/master/905561)
+- **Jackson 5 — [Christmas Album](https://musicbrainz.org/release-group/003d3be4-8f93-3914-85c2-d334870f58f9)** (1970 · reissue)  
+  A new all-analog cut from the 1970 master on 180-gram vinyl, in a gatefold sleeve. "Santa Claus Is Coming to Town" has never sounded this close. [Buy](https://www.discogs.com/master/121875)
+- **The Beach Boys — [The Beach Boys’ Christmas Album](https://musicbrainz.org/release-group/dae9e689-d16a-36c3-95b6-5e02891dd16f)** (1964 · new pressing)  
+  The 1964 classic, pressed on liquid-filled vinyl with gold glitter swirling inside. The fun one of the week. [Buy](https://www.discogs.com/master/78422)
+
+### Picks · Dec 11, 2026
+
+- **Michael Hurley, The Unholy Modal Rounders, Jeffrey Frederick & The Clamtones — [Have Moicy!](https://musicbrainz.org/release-group/b794625a-9dfd-3d43-9aab-17b72366543e)** (1976 · reissue)  
+  50th anniversary edition of a 1976 freak-folk classic, newly pressed with fresh liner notes. [Buy](https://www.discogs.com/master/329576)
+- **Adrianne Lenker — [abysskiss](https://musicbrainz.org/release-group/566373d2-1ab3-431b-9448-510b6c7f9001)** (2018 · reissue)  
+  Her quiet 2018 solo album, back on vinyl from 4AD. [Buy](https://www.discogs.com/master/1434070)
+- **Billy Bragg & Wilco — [Mermaid Avenue](https://musicbrainz.org/release-group/9ae4e54c-ec74-3f15-823a-8302fc9a832d)** (1998 · reissue)  
+  Woody Guthrie's unrecorded lyrics set to music. Reissued this week alongside a box set of unheard tracks. [Buy](https://www.discogs.com/master/9603)
+- **Veronica Falls — [Veronica Falls](https://musicbrainz.org/release-group/1bdf0c54-c3f8-4908-8f77-4caac2291833)** (2011 · reissue)  
+  15th anniversary edition of their debut, with covers and B-sides added. [Buy](https://www.discogs.com/master/371232)
+- **Nick Drake — [Pink Moon](https://musicbrainz.org/release-group/740ec10a-e887-38a6-a04d-fe2069c9e2a7)** (1972)  
+  Not a re-release, just one to have in any collection. [Buy](https://www.discogs.com/master/13933)
 
 ### Picks · Dec 4, 2026
 
