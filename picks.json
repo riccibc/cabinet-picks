@@ -192,6 +192,56 @@
           "buy": "https://www.discogs.com/master/99404"
         }
       ]
+    },
+    {
+      "goLive": "2027-01-01",
+      "title": "Picks",
+      "picks": [
+        {
+          "mbid": "42d725fb-a8b7-388c-8866-3b02789af326",
+          "artist": "Joni Mitchell",
+          "title": "Blue",
+          "year": 1971,
+          "note": "Joni's 1971 masterpiece on limited blue vinyl, as open-hearted a record as anyone has made.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/47744"
+        },
+        {
+          "mbid": "ea337405-285f-3846-9049-5e3addf149fc",
+          "artist": "The Band",
+          "title": "The Band",
+          "year": 1969,
+          "note": "The Brown Album, cut straight from the original 1969 tape, is as warm as records get.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/14499"
+        },
+        {
+          "mbid": "be55ce97-63c2-3302-abad-603a2ac83e87",
+          "artist": "Terry Callier",
+          "title": "What Color Is Love",
+          "year": 1972,
+          "note": "Callier's 1972 folk-soul masterpiece is back, and it's made for a slow first morning of the year.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/99495"
+        },
+        {
+          "mbid": "319206e1-404e-4019-9c91-78763dc19fef",
+          "artist": "Ghost Funk Orchestra",
+          "title": "Yours in the Ranks of Death",
+          "year": 2026,
+          "note": "Brooklyn psych-soul and boogaloo with a groove you can dig through twice.",
+          "tag": "new"
+        },
+        {
+          "mbid": "3b023116-0306-4065-834d-254d6ec48fe0",
+          "artist": "Lucy Dacus",
+          "title": "No Burden",
+          "year": 2016,
+          "note": "Her debut, ten years on, still lands like a friend saying the true thing.",
+          "tag": "reissue",
+          "buy": "https://www.discogs.com/master/1047250"
+        }
+      ]
     }
   ]
 }

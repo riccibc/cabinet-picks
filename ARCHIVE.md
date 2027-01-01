@@ -2,6 +2,23 @@
 
 Built from picks.json by scripts/build_archive.py. Don't edit by hand.
 
+## 2027
+
+5 records.
+
+### Picks · Jan 1, 2027
+
+- **Joni Mitchell — [Blue](https://musicbrainz.org/release-group/42d725fb-a8b7-388c-8866-3b02789af326)** (1971 · reissue)  
+  Joni's 1971 masterpiece on limited blue vinyl, as open-hearted a record as anyone has made. [Buy](https://www.discogs.com/master/47744)
+- **The Band — [The Band](https://musicbrainz.org/release-group/ea337405-285f-3846-9049-5e3addf149fc)** (1969 · reissue)  
+  The Brown Album, cut straight from the original 1969 tape, is as warm as records get. [Buy](https://www.discogs.com/master/14499)
+- **Terry Callier — [What Color Is Love](https://musicbrainz.org/release-group/be55ce97-63c2-3302-abad-603a2ac83e87)** (1972 · reissue)  
+  Callier's 1972 folk-soul masterpiece is back, and it's made for a slow first morning of the year. [Buy](https://www.discogs.com/master/99495)
+- **Ghost Funk Orchestra — [Yours in the Ranks of Death](https://musicbrainz.org/release-group/319206e1-404e-4019-9c91-78763dc19fef)** (2026 · new)  
+  Brooklyn psych-soul and boogaloo with a groove you can dig through twice.
+- **Lucy Dacus — [No Burden](https://musicbrainz.org/release-group/3b023116-0306-4065-834d-254d6ec48fe0)** (2016 · reissue)  
+  Her debut, ten years on, still lands like a friend saying the true thing. [Buy](https://www.discogs.com/master/1047250)
+
 ## 2026
 
 20 records.
